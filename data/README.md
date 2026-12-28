@@ -1,7 +1,21 @@
-# Dati
+# A31 - Descrittori discriminanti dei compartimenti
 
-Dataset Ecoli, UCI Machine Learning Repository, licenza CC BY 4.0.
-https://doi.org/10.24432/C5388M
+Gruppo FPA: Alessandro Abeille, Christian Fontana, Pellegrino Piccolo
 
-Il notebook scarica i dati automaticamente con `ucimlrepo` (id=39).
-Data di accesso: INSERIRE DATA
+## Obiettivo
+Quali segnali distinguono meglio le localizzazioni batteriche più comuni?
+
+## Dati
+Dataset Ecoli (UCI), classi cp, im e pp. Dettagli in `data/README.md`.
+
+## Esecuzione
+1. Aprire `notebooks/analisi_A31.ipynb` in Google Colab.
+2. Selezionare Runtime > Esegui tutto.
+3. Tabelle e figure vengono salvate in `results/`.
+
+In locale: `pip install -r requirements.txt jupyter`. La cella 13 serve solo in Colab.
+
+## Contenuto
+- `notebooks/`: analisi
+- `results/`: tabelle e figure
+- `report.pdf`: relazione scientifica
